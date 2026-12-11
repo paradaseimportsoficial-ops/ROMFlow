@@ -23,7 +23,7 @@ Suporte: paradaseimportsoficial@gmail.com.
 
 ## ROMFlow 0.1.23 — Downloads e instaladores
 
-## ROMFlow 0.1.23 — Downloads e instaladores
+
 
 - Downloads com pausa e retomada, preservação de parciais, velocidade, progresso e estimativa de tempo. A retomada depende do suporte do servidor e da identidade do arquivo.
 - Copiar link temporário e abrir em navegador ou gerenciador externo compatível.
@@ -47,3 +47,11 @@ Suporte: paradaseimportsoficial@gmail.com.
 
 ---
 
+
+## ROMFlow 0.1.24 — Compatibilidade e segurança da instalação
+
+Confira as notas e os anexos da [release v0.1.24](https://github.com/paradaseimportsoficial-ops/ROMFlow/releases/tag/v0.1.24).
+
+## ROMFlow 0.1.25 — Motorola e Samsung
+
+Central Samsung e instalação de firmware por USB/OTG em aparelhos compatíveis. A homologação física inicial foi realizada no Galaxy M52 com a versão piloto.

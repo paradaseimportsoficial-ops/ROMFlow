@@ -1,6 +1,6 @@
 # Política de privacidade — ROMFlow
 
-Revisada em 25 de novembro de 2026 · válida para os fluxos da versão 0.1.24
+Revisada em 10 de dezembro de 2026 · válida para os fluxos da versão 0.1.25
 
 ## Quem desenvolve o aplicativo
 
@@ -64,7 +64,7 @@ Use Sair da conta neste app para apagar a sessão técnica local. Limpar os dado
 
 ## Contato, público e alterações
 
-Dúvidas sobre o aplicativo e solicitações relacionadas aos dados sob responsabilidade do criador podem ser encaminhadas ao contato informado acima. O aplicativo foi pensado para proprietários adultos de aparelhos e profissionais de assistência; não é direcionado a crianças. Alterações relevantes nesta política serão informadas na versão correspondente do aplicativo. Data desta revisão: 25 de novembro de 2026. Contato de suporte e privacidade: paradaseimportsoficial@gmail.com.
+Dúvidas sobre o aplicativo e solicitações relacionadas aos dados sob responsabilidade do criador podem ser encaminhadas ao contato informado acima. O aplicativo foi pensado para proprietários adultos de aparelhos e profissionais de assistência; não é direcionado a crianças. Alterações relevantes nesta política serão informadas na versão correspondente do aplicativo. Data desta revisão: 10 de dezembro de 2026. Contato de suporte e privacidade: paradaseimportsoficial@gmail.com.
 
 ## Políticas e documentos dos serviços
 
@@ -79,3 +79,22 @@ Dúvidas sobre o aplicativo e solicitações relacionadas aos dados sob responsa
 Novos downloads usam um serviço em primeiro plano com notificação e um arquivo parcial na coleção Downloads do Android, mantido pendente até a conclusão. A pausa preserva o parcial; cancelar o remove. O aplicativo guarda localmente o endereço temporário do arquivo, criptografado com Android Keystore, e metadados de progresso, tamanho e validação HTTP. Não guarda modelo ou IMEI para renovar automaticamente links. Um novo link pode ser consultado por ação do usuário; a retomada depende do suporte do servidor e da confirmação de identidade do arquivo. Após reiniciar o celular ou se o Android encerrar o serviço, abra o aplicativo para retomar. O Android pode limitar a duração do serviço. Ao concluir, o app verifica tamanho, CRCs do ZIP e calcula SHA-256; isso não comprova a origem ou autenticidade da ROM.
 
 Os últimos 50 eventos técnicos permanecem locais e incluem horário, etapa, código fixo de erro, resposta HTTP, estado da rede, tentativas e progresso. O relatório preparado para e-mail também identifica a versão do app, do Android e o fabricante/modelo deste celular. Não inclui IMEI, credenciais, sessão, endereço completo de download ou conteúdo de respostas. Só é compartilhado se você escolher Reportar erro e enviar pelo seu aplicativo de e-mail após revisar. Limpar os dados do app remove os registros e o endereço criptografado; arquivos concluídos podem continuar em Downloads. Ao copiar o link ou abrir outro gerenciador, você compartilha com ele o endereço do firmware, que pode conter uma autorização temporária para esse arquivo. Nenhuma credencial da API é adicionada. O aplicativo externo aplica suas próprias políticas e controla o download.
+
+
+## Central Samsung
+
+Ao consultar firmware Samsung, o modelo e o código CSC informados são usados para consultar o serviço de distribuição Samsung. Esse serviço recebe os parâmetros necessários à consulta e dados técnicos da conexão, como o endereço IP. Os arquivos de firmware são baixados do endereço indicado pelo serviço. A revisão dos componentes e o plano de instalação por USB/OTG são processados no Android controlador; arquivos de firmware, seriais e dados da gravação não são enviados ao ROMFlow Analytics pelo código do aplicativo. Os registros locais podem ser removidos ao limpar os dados do app; arquivos mantidos em Downloads ou na pasta escolhida devem ser apagados separadamente.
+
+## Relatórios voluntários de bugs e sugestões
+
+A central de bugs e sugestões permite elaborar e revisar um relatório TXT local. O envio direto é opcional e exige confirmação explícita após a revisão; editar o conteúdo exige nova revisão. Quando o envio é escolhido, o aplicativo transmite por HTTPS tipo, categoria, título, descrição, versão do ROMFlow e versão do Android. O servidor Cloudflare Workers/D1 acrescenta ID, data e estado de processamento para investigar problemas e melhorar o aplicativo. Não há fila automática de reenvio. Não inclua IMEI, serial, localização, senhas, tokens, nome, contato, caminhos pessoais ou arquivos. O filtro de padrões não garante remoção de todos os dados pessoais: revise antes de enviar. O código do serviço não grava IP ou identificador do aparelho na tabela de relatórios; a Cloudflare pode processar dados técnicos da conexão para operar e proteger o serviço. O processamento pode ocorrer fora do Brasil.
+
+Quando configurada, a notificação Telegram inclui apenas o tipo e o ID do relatório; título, descrição e identificadores do aparelho não são repassados. A configuração do serviço prevê exclusão automática diária, em lotes, de relatórios com mais de 90 dias da base ativa, condicionada à aprovação de privacidade, ao agendamento e ao funcionamento do serviço. Cópias de recuperação e registros do provedor podem ter prazos distintos. Para solicitar acesso, correção ou exclusão de dados sob responsabilidade do criador, use o contato acima; como não há conta vinculada, podem ser necessários dados do relatório para localizá-lo. Apagar os dados locais não apaga um relatório já enviado.
+
+## Estatísticas de uso opcionais
+
+As estatísticas de uso são separadas dos relatórios voluntários. O resumo local pode ser apagado ao desligar a opção. A transmissão remota fica desligada por padrão e exige consentimento separado. Quando ativada, envia por HTTPS somente o tipo de evento (primeira abertura após o consentimento ou atividade diária) e a versão do ROMFlow. O serviço agrega contagens por data UTC, versão e tipo, sem identificador individual. O aplicativo limita localmente as tentativas, mas falhas, reinstalações, limpeza de dados e abuso podem alterar as contagens; elas não representam usuários únicos nem instalações verificadas. A Cloudflare pode processar dados técnicos da conexão, mas o código do ROMFlow não registra IP na tabela de estatísticas. Desativar interrompe novos envios, embora uma requisição em andamento possa terminar. As contagens já agregadas não podem ser atribuídas a um usuário para exclusão individual. O aplicativo funciona sem esse consentimento.
+
+## Outros serviços e apoio
+
+O botão PayPal abre uma página externa de apoio voluntário; o ROMFlow não coleta dados do pagamento nem confirma a transação. As políticas da instituição escolhida se aplicam. [Privacidade Cloudflare](https://www.cloudflare.com/privacypolicy/) e [Privacidade Telegram](https://telegram.org/privacy) também podem se aplicar aos fluxos opcionais descritos acima.

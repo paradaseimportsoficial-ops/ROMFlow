@@ -1,20 +1,23 @@
-# ROMFlow — ROMs Motorola e ferramentas USB
+# ROMFlow — Firmwares Motorola e Samsung
 
 <img src="docs/icone-512.png" width="96" alt="Ícone do ROMFlow">
 
-**Aplicativo Android para consultar e baixar firmware original Motorola e realizar instalações e operações compatíveis em outro aparelho por USB/OTG, sem computador.**
+**Aplicativo Android para consultar firmware original Motorola e Samsung e realizar instalações compatíveis em outro aparelho por USB/OTG, diretamente pelo Android.**
 
-Por **Técnico Root — Ivanildo Sousa**. Projeto independente, sem vínculo com Motorola ou Lenovo.
+Por **Técnico Root — Ivanildo Sousa**. Projeto independente, sem vínculo com Motorola, Lenovo ou Samsung.
+
+## Novidades da v0.1.25
+
+A central Samsung acrescenta consulta por modelo e CSC e instalação por USB/OTG em aparelhos compatíveis. A edição também exibe as novidades da versão após a instalação e mantém o canal oficial de atualização obrigatória do GitHub.
 
 ## Download
 
 **[📥 Baixar a versão mais recente](https://github.com/paradaseimportsoficial-ops/ROMFlow/releases/latest)**
 
-Baixe **ROMFlow.apk** na publicação mais recente. O arquivo **SHA256SUMS.txt** permite conferir o download. A versão **0.1.24** amplia o tratamento seguro de instaladores Motorola, destaca apagamentos e bloqueia destinos de download locais ou privados. Português, inglês, espanhol e árabe continuam disponíveis. Instale por cima da versão anterior para manter os dados do aplicativo.
+Baixe **ROMFlow.apk** e **SHA256SUMS.txt** na mesma release. Confira o arquivo antes de instalar. A edição do GitHub exige a atualização quando encontra uma versão estável mais recente no canal oficial. As notas aparecem na tela de atualização. A instalação mantém o pacote e exige o certificado oficial.
 
-## Funções
+## Motorola
 
-- **Idiomas:** português (Brasil), inglês, espanhol e árabe, com troca pelo botão 🌐 Idioma na tela principal.
 - **Baixar ROM:** catálogo Motorola/Lenovo, consulta por modelo XT e IMEI e download no celular.
 - **Meus downloads:** pausa e retomada, progresso, velocidade e estimativa de tempo; preserva o arquivo parcial quando possível. A retomada depende do servidor e da identidade do arquivo.
 - **Download externo:** copiar o link temporário ou abrir em navegador/gerenciador compatível, sem compartilhar credenciais da API.
@@ -23,13 +26,21 @@ Baixe **ROMFlow.apk** na publicação mais recente. O arquivo **SHA256SUMS.txt**
 - **Instalar ROM:** confere imagens e prepara firmware original compatível para outro Motorola, com escolha entre instalação limpa e tentar manter dados, revisão do plano final e das etapas omitidas.
 - **Converter XML em SH:** exporta `flash-romflow.sh` para Bash/Termux e permite importar o SH gerado pelo próprio ROMFlow, por formato fechado e verificações SHA-256. SHs novos não precisam do XML separado; scripts antigos da beta.4 exigem o XML correspondente.
 - **Diagnóstico:** eventos locais e relatório técnico para revisar e enviar voluntariamente pelo seu aplicativo de e-mail, sem IMEI ou credenciais no relatório.
-- **Avançado:** flash de imagens, seleção de slot A/B ou ambos, boot temporário, ZIP por ADB sideload e instaladores BAT/SH/XML compatíveis.
+## Samsung
+
+A central Samsung reúne a consulta de firmware original por modelo e CSC e a instalação por USB/OTG em aparelhos compatíveis. Prepare o pacote, selecione os componentes BL, AP, CP, CSC ou HOME_CSC conforme a ROM e conecte o aparelho de destino em Download Mode. Confira a identificação do dispositivo, o plano de instalação e os avisos antes de confirmar. Acompanhe o progresso no controlador até a conclusão.
+
+A instalação física de homologação foi realizada no Galaxy M52 com a versão piloto e confirmou 34 destinos de gravação e a reinicialização. O RC Geral remove a restrição a esse modelo. A compatibilidade de outros aparelhos depende da variante, do firmware e do protocolo aceito pelo dispositivo. Faça backup mesmo ao escolher HOME_CSC.
+
+## Ferramentas avançadas
+
+- Flash de imagens, seleção de slot A/B ou ambos, boot temporário, ZIP por ADB sideload e instaladores BAT/SH/XML compatíveis.
 
 As operações avançadas também podem ser usadas com custom ROMs e recoveries compatíveis. Siga o guia específico do aparelho e do pacote; não há suporte universal a qualquer celular ou script.
 
 ## Como usar
 
-É necessário Android 10 ou superior, internet e espaço livre. Para consultar o catálogo, entre na conta Motorola/Lenovo, confira o modelo e informe o IMEI. A ajuda do aplicativo mostra onde encontrar esses dados nas configurações ou com `*#06#` no app Telefone.
+É necessário um controlador Android 10 ou superior com suporte ARM64 para a instalação Samsung. Reserve espaço para o pacote e os arquivos extraídos. Os catálogos e downloads exigem internet. Para consultar o catálogo Motorola, entre na conta Motorola/Lenovo, confira o modelo e informe o IMEI. A ajuda do aplicativo mostra onde encontrar esses dados nas configurações ou com `*#06#` no app Telefone.
 
 Para operações USB, use um celular controlador com USB Host/OTG, cabo compatível e outro aparelho no modo indicado pelo guia da ROM. **O ROMFlow não instala a ROM no próprio celular em que está aberto.**
 
@@ -53,16 +64,19 @@ Gravar ambos os slots sobrescreve as duas cópias; não muda o slot ativo nem du
 
 O mantenedor validou instalação stock por XML usando Edge 50 Fusion como controlador e Moto G84 como destino, mantendo dados, e aprovou os fluxos SH/XML nas betas da 0.1.23. **BAT ainda não teve teste físico nesta atualização.** Há testes automatizados, inclusive Bash com fastboot simulado; eles não comprovam compatibilidade universal ou substituem teste no aparelho.
 
-## Interface
+## Capturas
 
-Captura da versão 0.1.16; detalhes podem diferir da versão atual.
+Capturas de desenvolvimento da v0.1.25.
 
-<img src="docs/capturas/inicio-016.png" width="300" alt="Tela inicial do ROMFlow">
+| Instalação Motorola | Seleção de componentes Samsung |
+| --- | --- |
+| <img src="docs/capturas/motorola-instalacao-v025-dev.png" width="260" alt="Instalação Motorola via USB/OTG"> | <img src="docs/capturas/samsung-selecao-v025-dev.png" width="260" alt="Seleção de arquivos de firmware Samsung"> |
 
 ## Histórico das atualizações
 
 | Versão | Resumo |
 | --- | --- |
+| 0.1.25 | Central Samsung e instalação por USB/OTG em aparelhos compatíveis. |
 | 0.1.24 | Compatibilidade de manifests com apagamentos adicionais condicionais, confirmação de partições, avisos destacados e bloqueio de destinos privados nos downloads. |
 | 0.1.23 | Downloads retomáveis, links externos, diagnóstico, conversão/importação SH, revisão de instaladores e traduções da licença. |
 | 0.1.22 | Português, inglês, espanhol e árabe, com seletor de idioma. |
@@ -80,15 +94,22 @@ Captura da versão 0.1.16; detalhes podem diferir da versão atual.
 | 0.1.10 | Padronização do nome ROMFlow e da pasta de downloads. |
 | 0.1.9 | Consulta e download de firmware Motorola. |
 
-As páginas das releases preservam as notas das versões. Prefira sempre o APK mais recente. Os links automáticos **Source code** do GitHub são cópias dos materiais deste repositório público: **não contêm o projeto Android do aplicativo**.
+Consulte as [releases](https://github.com/paradaseimportsoficial-ops/ROMFlow/releases) e o [histórico complementar](docs/HISTORICO.md). Prefira sempre o APK mais recente. Os links automáticos **Source code** do GitHub são cópias dos materiais deste repositório público: **não contêm o projeto Android do aplicativo**.
 
 ## Privacidade e suporte
 
-O app contém anúncios e oferece apoio voluntário por Pix. Anúncios dependem da disponibilidade e autorização do AdMob; a ausência de um anúncio não impede o acesso ao arquivo baixado. Leia a [política de privacidade](docs/PRIVACIDADE.md).
+O app contém anúncios. Anúncios dependem da disponibilidade e autorização do AdMob; a ausência de um anúncio não impede o acesso ao arquivo baixado. Leia a [política de privacidade](docs/PRIVACIDADE.md).
 
 Contato: [paradaseimportsoficial@gmail.com](mailto:paradaseimportsoficial@gmail.com). Ao relatar problemas, informe a versão do app, o Android e o que aconteceu. Não publique IMEI, credenciais ou links de sessão.
 
+## Apoie o ROMFlow
+
+Abra **Sobre → Ajude o ROMFlow a crescer** para apoiar o desenvolvimento. Pix e PayPal são opções voluntárias. O ícone Binance indica indisponibilidade enquanto a opção não estiver ativa.
+
 ## Créditos
+
+Consulte as [atribuições e licenças de terceiros](docs/ATRIBUICOES.md), incluindo Moto Firmware Downloader, Bifrost, Samloader-RS/Odin e os ícones de apoio.
+
 
 Base técnica adaptada de [Moto Firmware Downloader, de JoshRob](https://github.com/JoshRob297/moto-firmware-downloader), sob [licença MIT](THIRD_PARTY_LICENSES.txt). Marcas pertencem aos respectivos titulares.
 
