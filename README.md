@@ -16,6 +16,18 @@ A central Samsung acrescenta consulta por modelo e CSC e instalação por USB/OT
 
 Baixe **ROMFlow.apk** e **SHA256SUMS.txt** na mesma release. Confira o arquivo antes de instalar. A edição do GitHub exige a atualização quando encontra uma versão estável mais recente no canal oficial. As notas aparecem na tela de atualização. A instalação mantém o pacote e exige o certificado oficial.
 
+## Capturas oficiais · ROMFlow v0.1.25
+
+Conheça as telas do aplicativo na sequência das suas funções.
+
+| 01 · Motorola | 02 · Instalar ROM | 03 · Samsung |
+| :---: | :---: | :---: |
+| <img src="docs/capturas/01-motorola.png" height="420" alt="Motorola"> | <img src="docs/capturas/02-instalar-rom.png" height="420" alt="Instalar ROM"> | <img src="docs/capturas/03-samsung.png" height="420" alt="Samsung"> |
+
+| 04 · USB avançado | 05 · Ferramentas ADB |
+| :---: | :---: |
+| <img src="docs/capturas/04-usb-avancado.png" height="420" alt="USB avançado"> | <img src="docs/capturas/05-ferramentas-adb.png" height="420" alt="Ferramentas ADB"> |
+
 ## Motorola
 
 - **Baixar ROM:** catálogo Motorola/Lenovo, consulta por modelo XT e IMEI e download no celular.
@@ -63,14 +75,6 @@ Faça backup e confirme modelo, variante e ROM. Arquivos ou partições incorret
 Gravar ambos os slots sobrescreve as duas cópias; não muda o slot ativo nem duplica uma ROM inteira automaticamente. Use o modo adequado do aparelho para cada partição. Revise todas as etapas e apagamentos do instalador e conclua a formatação manual no recovery quando o fluxo exigir. ZIP de recovery não deve ser tratado como imagem de partição.
 
 O mantenedor validou instalação stock por XML usando Edge 50 Fusion como controlador e Moto G84 como destino, mantendo dados, e aprovou os fluxos SH/XML nas betas da 0.1.23. **BAT ainda não teve teste físico nesta atualização.** Há testes automatizados, inclusive Bash com fastboot simulado; eles não comprovam compatibilidade universal ou substituem teste no aparelho.
-
-## Capturas
-
-Capturas de desenvolvimento da v0.1.25.
-
-| Instalação Motorola | Seleção de componentes Samsung |
-| --- | --- |
-| <img src="docs/capturas/motorola-instalacao-v025-dev.png" width="260" alt="Instalação Motorola via USB/OTG"> | <img src="docs/capturas/samsung-selecao-v025-dev.png" width="260" alt="Seleção de arquivos de firmware Samsung"> |
 
 ## Histórico das atualizações
 
