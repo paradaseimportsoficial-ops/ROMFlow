@@ -6,19 +6,23 @@
 
 Por **Técnico Root — Ivanildo Sousa**. Projeto independente, sem vínculo com Motorola, Lenovo ou Samsung.
 
-## Novidades da v0.1.25
+## Novidades da v0.1.26
 
-A central Samsung acrescenta consulta por modelo e CSC e instalação por USB/OTG em aparelhos compatíveis. A edição também exibe as novidades da versão após a instalação e mantém o canal oficial de atualização obrigatória do GitHub.
+- **Instalação completa Motorola por USB/OTG** com os modos **Auto**, **Slot A** e **Slot B** na aba **Instalar**. O modo Auto foi preservado e os modos individuais de Slot A e Slot B foram corrigidos.
+- **Testes físicos no Moto G84** confirmaram a instalação nos modos individuais, com inicialização normal do Android e preservação dos aplicativos e dados nos testes realizados.
+- **Instalação de imagens avulsas** continua disponível na aba **Avançado**, com seleção de Slot A, Slot B ou A+B.
+
+A central Samsung mantém a consulta por modelo e CSC e a instalação por USB/OTG em aparelhos compatíveis. O ROMFlow exibe as novidades após a instalação e mantém a atualização obrigatória pelo canal oficial do GitHub.
 
 ## Download
 
-**[📥 Baixar a versão mais recente](https://github.com/paradaseimportsoficial-ops/ROMFlow/releases/latest)**
+**[📥 Baixar ROMFlow v0.1.26 · versão estável mais recente](https://github.com/paradaseimportsoficial-ops/ROMFlow/releases/latest)**
 
 Baixe **ROMFlow.apk** e **SHA256SUMS.txt** na mesma release. Confira o arquivo antes de instalar. A edição do GitHub exige a atualização quando encontra uma versão estável mais recente no canal oficial. As notas aparecem na tela de atualização. A instalação mantém o pacote e exige o certificado oficial.
 
 ## Capturas oficiais · ROMFlow v0.1.25
 
-Conheça as telas do aplicativo na sequência das suas funções.
+As imagens abaixo mostram a interface da v0.1.25.
 
 | 01 · Motorola | 02 · Instalar ROM | 03 · Samsung |
 | :---: | :---: | :---: |
@@ -35,14 +39,14 @@ Conheça as telas do aplicativo na sequência das suas funções.
 - **Download externo:** copiar o link temporário ou abrir em navegador/gerenciador compatível, sem compartilhar credenciais da API.
 - **Modelo automático sem root:** confira a sugestão do modelo e informe o IMEI manualmente.
 - **Reconhecimento USB:** identifica outro Motorola em fastboot por USB/OTG quando o aparelho fornece os dados.
-- **Instalar ROM:** confere imagens e prepara firmware original compatível para outro Motorola, com escolha entre instalação limpa e tentar manter dados, revisão do plano final e das etapas omitidas.
+- **Instalar ROM:** confere imagens e prepara firmware original compatível para outro Motorola. Na instalação completa, selecione Auto, Slot A ou Slot B, escolha entre instalação limpa e tentativa de manter os dados e revise o plano final e as etapas omitidas.
 - **Converter XML em SH:** exporta `flash-romflow.sh` para Bash/Termux e permite importar o SH gerado pelo próprio ROMFlow, por formato fechado e verificações SHA-256. SHs novos não precisam do XML separado; scripts antigos da beta.4 exigem o XML correspondente.
 - **Diagnóstico:** eventos locais e relatório técnico para revisar e enviar voluntariamente pelo seu aplicativo de e-mail, sem IMEI ou credenciais no relatório.
 ## Samsung
 
 A central Samsung reúne a consulta de firmware original por modelo e CSC e a instalação por USB/OTG em aparelhos compatíveis. Prepare o pacote, selecione os componentes BL, AP, CP, CSC ou HOME_CSC conforme a ROM e conecte o aparelho de destino em Download Mode. Confira a identificação do dispositivo, o plano de instalação e os avisos antes de confirmar. Acompanhe o progresso no controlador até a conclusão.
 
-A instalação física de homologação foi realizada no Galaxy M52 com a versão piloto e confirmou 34 destinos de gravação e a reinicialização. O RC Geral remove a restrição a esse modelo. A compatibilidade de outros aparelhos depende da variante, do firmware e do protocolo aceito pelo dispositivo. Faça backup mesmo ao escolher HOME_CSC.
+A instalação física de homologação foi realizada no Galaxy M52 com a versão piloto e confirmou 34 destinos de gravação e a reinicialização. A distribuição oficial atende aos aparelhos compatíveis com o motor Samsung. A compatibilidade de outros aparelhos depende da variante, do firmware e do protocolo aceito pelo dispositivo. Faça backup mesmo ao escolher HOME_CSC.
 
 ## Ferramentas avançadas
 
@@ -74,12 +78,13 @@ Faça backup e confirme modelo, variante e ROM. Arquivos ou partições incorret
 
 Gravar ambos os slots sobrescreve as duas cópias; não muda o slot ativo nem duplica uma ROM inteira automaticamente. Use o modo adequado do aparelho para cada partição. Revise todas as etapas e apagamentos do instalador e conclua a formatação manual no recovery quando o fluxo exigir. ZIP de recovery não deve ser tratado como imagem de partição.
 
-O mantenedor validou instalação stock por XML usando Edge 50 Fusion como controlador e Moto G84 como destino, mantendo dados, e aprovou os fluxos SH/XML nas betas da 0.1.23. **BAT ainda não teve teste físico nesta atualização.** Há testes automatizados, inclusive Bash com fastboot simulado; eles não comprovam compatibilidade universal ou substituem teste no aparelho.
+O mantenedor validou instalação stock por XML usando Edge 50 Fusion como controlador e Moto G84 como destino, mantendo dados, e aprovou os fluxos SH/XML nas betas da 0.1.23. **O fluxo BAT não foi homologado nesses testes físicos.** Há testes automatizados, inclusive Bash com fastboot simulado; eles não comprovam compatibilidade universal ou substituem teste no aparelho.
 
 ## Histórico das atualizações
 
 | Versão | Resumo |
 | --- | --- |
+| 0.1.26 | Instalação completa Motorola corrigida nos slots A e B, modo Auto preservado e testes físicos dos modos individuais no Moto G84. |
 | 0.1.25 | Central Samsung e instalação por USB/OTG em aparelhos compatíveis. |
 | 0.1.24 | Compatibilidade de manifests com apagamentos adicionais condicionais, confirmação de partições, avisos destacados e bloqueio de destinos privados nos downloads. |
 | 0.1.23 | Downloads retomáveis, links externos, diagnóstico, conversão/importação SH, revisão de instaladores e traduções da licença. |
